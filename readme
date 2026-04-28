@@ -1,0 +1,27 @@
+Professional Multi-Step Registration Form
+A sleek, user-friendly multi-step registration interface designed to improve user experience by breaking down complex data entry into digestible sections.
+
+🚀 Features
+Step-by-Step Navigation: Logical flow from Personal Info to Security.
+
+Dynamic Progress Bar: Visual feedback using CSS transitions to show completion percentage.
+
+Client-Side Validation: Utilizes HTML5 constraints and custom JavaScript to ensure passwords match before submission.
+
+Secure Backend Handling: A PHP script to sanitize inputs and process the POST request.
+
+Responsive Design: Fully styled with a clean, modern aesthetic that fits all screen sizes.
+
+🛠️ Tech Stack
+Frontend: HTML5, CSS3 (Flexbox/Animations), Vanilla JavaScript.
+
+Backend: PHP (Form handling and sanitization).
+
+📂 File Structure
+index.php: The main structure containing the multi-step form.
+
+style.css: Modern UI styling and progress bar animations.
+
+script.js: Logic for navigation, progress tracking, and validation.
+
+submit.php: Backend logic to display and handle submitted data.
